@@ -5,8 +5,10 @@
 ## Business questions
 1.Customer Segmentation- Who are our most valuable customers ?   
 2.Cohort Analysis - How do each customer group generate revenue per head count?  
-3.
+3.Retention Analysis - What is the propotion of customer we retain after acqusition ?
+
 ## Analysis Approach
+
 ### 1. Customer Segmentation
  - Categorized customer based total life-time value and defined various tiers based on percentiles  
  - Assigned customer to High,mid,low values  
@@ -49,6 +51,7 @@ Revenue per customer shows an alarming decreasing trend  overtime
 Value extracted from customers is decreasing overtime and needs further investigation.
 In 2023 there is decrease in customer acquired 
 With both lowering LTV and decreasing customer acquisition,the company is facing revenue decline 
+
 ### 3. Customer retention 
 - 
 Query:[](/Scripts/customer_retetion.sql)  
